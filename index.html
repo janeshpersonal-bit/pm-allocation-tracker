@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0b3d91">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PM Tracker">
+  <title>PM Allocation Tracker</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: #0b3d91;
+    }
+
+    .app-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    iframe {
+      position: absolute;
+      top: -28px;
+      left: 0;
+      width: 100%;
+      height: calc(100% + 28px);
+      border: none;
+      background-color: #eef2f6;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <iframe
+      src="https://script.google.com/macros/s/AKfycby4jnxp0H6BvQ7yGHJWhyYTOH23LSlK0IolNvbxaRc7dzuUBCB8KIjgUTXUPtFN4c7oCA/exec"
+      allow="camera; microphone; geolocation; fullscreen; clipboard-read; clipboard-write"
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
